@@ -26,12 +26,10 @@ export function BookingProvider({ children }: { children: ReactNode }) {
   const openBooking = useCallback((service?: BookingService) => {
     setActiveService(service ?? "consultation");
     setIsOpen(true);
-    document.body.style.overflow = "hidden";
   }, []);
 
   const closeBooking = useCallback(() => {
     setIsOpen(false);
-    document.body.style.overflow = "";
   }, []);
 
   const value = useMemo(

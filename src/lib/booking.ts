@@ -6,6 +6,12 @@ export const bookingLinks: Record<BookingService, string> = {
   consultation: "darnold/consultation",
 };
 
+export const bookingUrls: Record<BookingService, string> = {
+  cut: "https://cal.com/darnold/cut",
+  color: "https://cal.com/darnold/color",
+  consultation: "https://cal.com/darnold/consultation",
+};
+
 export const bookingLabels: Record<BookingService, string> = {
   cut: "Haircut",
   color: "Custom Color",
