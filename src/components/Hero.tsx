@@ -35,7 +35,7 @@ export default function Hero() {
           </div>
 
           <div className="mt-8">
-            <BookButton size="large" label="Book an Appointment" />
+            <BookButton size="large" label="Book an Appointment" scrollToBook />
           </div>
         </div>
 

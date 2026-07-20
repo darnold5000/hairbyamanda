@@ -9,6 +9,7 @@ type BookButtonProps = {
   size?: "default" | "large";
   service?: "cut" | "color" | "consultation";
   variant?: "primary" | "secondary";
+  scrollToBook?: boolean;
 };
 
 export default function BookButton({
@@ -17,6 +18,7 @@ export default function BookButton({
   size = "default",
   service,
   variant = "primary",
+  scrollToBook = false,
 }: BookButtonProps) {
   const { openBooking } = useBooking();
 
@@ -28,11 +30,21 @@ export default function BookButton({
       ? "bg-accent text-white shadow-sm hover:bg-accent/90"
       : "border border-border bg-background text-text hover:border-accent hover:text-accent";
 
+  const classes = `inline-flex items-center justify-center rounded-full font-semibold transition ${sizeClasses} ${variantClasses} ${className}`;
+
+  if (scrollToBook) {
+    return (
+      <a href="#book" className={classes}>
+        {label ?? siteConfig.bookingLabel}
+      </a>
+    );
+  }
+
   return (
     <button
       type="button"
       onClick={() => openBooking(service)}
-      className={`inline-flex items-center justify-center rounded-full font-semibold transition ${sizeClasses} ${variantClasses} ${className}`}
+      className={classes}
     >
       {label ?? siteConfig.bookingLabel}
     </button>

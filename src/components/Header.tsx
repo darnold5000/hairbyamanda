@@ -3,7 +3,6 @@
 import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { siteConfig } from "@/config/site";
-import BookButton from "./BookButton";
 
 const navItems = [
   { label: "Home", href: "#home" },
@@ -59,11 +58,6 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <BookButton
-            label={siteConfig.bookNowLabel}
-            className="hidden sm:inline-flex"
-            size="default"
-          />
           <button
             type="button"
             className="rounded-full border border-border p-2 text-text lg:hidden"
