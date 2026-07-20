@@ -1,7 +1,6 @@
 export type GalleryImage = {
   src: string;
   alt: string;
-  placeholder?: boolean;
 };
 
 export const siteConfig = {
@@ -55,7 +54,6 @@ export const siteConfig = {
   instagram: "",
 
   heroImage: "/images/amanda.jpg",
-  aboutImage: "/images/amanda.jpg",
 
   bio: [
     "With more than eleven years behind the chair, I specialize in creating beautiful, dimensional hair that still feels like you — from soft blondes and lived-in color to rich brunettes and beaded weft extensions.",
@@ -63,12 +61,30 @@ export const siteConfig = {
   ] as const,
 
   galleryImages: [
-    { src: "/images/gallery/gallery-1.jpg", alt: "Dimensional blonde color" },
-    { src: "/images/gallery/gallery-2.jpg", alt: "Lived-in brunette styling" },
-    { src: "/images/gallery/gallery-3.jpg", alt: "Soft blonde highlights" },
-    { src: "/images/gallery/hair-color.jpg", alt: "Custom color work" },
-    { src: "/images/gallery/salon-lifestyle.jpg", alt: "Precision cut and style" },
-    { src: "/images/gallery/treatment.jpg", alt: "Hair treatment and finish" },
+    {
+      src: "/images/gallery/portfolio-1.png",
+      alt: "Before and after: auburn length transformation with honey-blonde balayage",
+    },
+    {
+      src: "/images/gallery/portfolio-2.png",
+      alt: "Before and after: men's fade haircut and beard grooming",
+    },
+    {
+      src: "/images/gallery/portfolio-3.png",
+      alt: "Before and after: brunette to dimensional blonde balayage with curls",
+    },
+    {
+      src: "/images/gallery/portfolio-4.png",
+      alt: "Before and after: dark hair to shoulder-length lob with warm highlights",
+    },
+    {
+      src: "/images/gallery/portfolio-5.png",
+      alt: "Before and after: waist-length hair to chin-length bob",
+    },
+    {
+      src: "/images/gallery/portfolio-6.png",
+      alt: "Before and after: long blonde hair to textured chin-length bob",
+    },
   ] satisfies GalleryImage[],
 
   themeColor: "#9a8578",

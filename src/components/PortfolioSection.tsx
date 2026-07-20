@@ -8,7 +8,7 @@ export default function PortfolioSection() {
       <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
         <SectionHeading
           title="Portfolio"
-          description="A selection of color, cuts, and styling from the salon."
+          description="A selection of color, cuts, and styling transformations."
         />
 
         <div className="mt-12 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">

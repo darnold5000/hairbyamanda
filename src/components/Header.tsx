@@ -8,7 +8,6 @@ import BookButton from "./BookButton";
 const navItems = [
   { label: "Home", href: "#home" },
   { label: "Services", href: "#services" },
-  { label: "About", href: "#about" },
   { label: "Portfolio", href: "#portfolio" },
   { label: "Book", href: "#book" },
 ] as const;

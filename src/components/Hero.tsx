@@ -22,14 +22,20 @@ export default function Hero() {
             {siteConfig.specialtyStatement}
           </p>
 
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className="mt-6 space-y-4 max-w-lg text-base leading-relaxed text-muted">
+            {siteConfig.bio.map((paragraph) => (
+              <p key={paragraph.slice(0, 32)}>{paragraph}</p>
+            ))}
+          </div>
+
+          <div className="mt-6 border-t border-border pt-5">
+            <p className="text-sm text-muted">
+              {siteConfig.title} · {siteConfig.location.label}
+            </p>
+          </div>
+
+          <div className="mt-8">
             <BookButton size="large" label="Book an Appointment" />
-            <a
-              href="#about"
-              className="inline-flex items-center justify-center rounded-full border border-border bg-background px-8 py-4 text-base font-semibold text-text transition hover:border-accent hover:text-accent"
-            >
-              Meet Amanda
-            </a>
           </div>
         </div>
 

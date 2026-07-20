@@ -1,4 +1,3 @@
-import AboutSection from "@/components/AboutSection";
 import BookSection from "@/components/BookSection";
 import Hero from "@/components/Hero";
 import { JsonLd } from "@/components/JsonLd";
@@ -15,7 +14,6 @@ export default function HomePage() {
         <Hero />
         <SpecialtyStrip />
         <ServicesSection />
-        <AboutSection />
         <PortfolioSection />
         <BookSection />
       </main>
